@@ -80,16 +80,27 @@ Dataset wajah mahasiswa
 
 📂 Struktur Project (Flutter)
 lib/
+
  ┣ models/
+ 
  ┣ pages/
+ 
  ┣ services/
+ 
  ┣ widgets/
+ 
  ┣ main.dart
+ 
 assets/
+
  ┗ images/
+ 
 android/
+
 ios/
+
 web/
+
 
 ⚙️ Cara Instalasi & Menjalankan Aplikasi
 1. Clone Repository
